@@ -1,0 +1,4 @@
+# This package is published to npm from this folder. index.js starts with
+# "#!/usr/bin/env node"; with CRLF line endings (core.autocrlf=true on Windows)
+# that shebang breaks `npx grahaapi-mcp` on macOS and Linux.
+* text=auto eol=lf

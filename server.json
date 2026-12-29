@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Vaigo/grahaapi-mcp",
+  "title": "GrahaAPI",
+  "description": "Vedic astrology and planet positions: kundli, panchang, dasha, matching, transits, eclipses",
+  "websiteUrl": "https://grahaapi.com/mcp-server",
+  "repository": {
+    "url": "https://github.com/Vaigo/grahaapi-mcp",
+    "source": "github"
+  },
+  "version": "1.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "grahaapi-mcp",
+      "version": "1.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "GRAHAAPI_API_KEY",
+          "description": "Your key. Any key that starts with sk-test- works free and without an account, on a sample chart; sk-prod- keys give real readings",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

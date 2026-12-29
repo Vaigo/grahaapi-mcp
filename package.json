@@ -1,0 +1,62 @@
+{
+  "name": "grahaapi-mcp",
+  "version": "1.1.1",
+  "mcpName": "io.github.Vaigo/grahaapi-mcp",
+  "description": "MCP server for GrahaAPI: Vedic astrology tools (kundli, panchang, dasha, kundli milan) and exact planetary positions, transits, retrogrades and eclipses from the Amogh Engine, for any MCP-compatible AI agent",
+  "type": "module",
+  "bin": {
+    "grahaapi-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node index.js",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "node scripts/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vaigo/grahaapi-mcp.git"
+  },
+  "homepage": "https://grahaapi.com/mcp-server",
+  "bugs": {
+    "url": "https://grahaapi.com/contact",
+    "email": "support@grahaapi.com"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agent",
+    "vedic-astrology",
+    "astrology",
+    "jyotish",
+    "kundli",
+    "panchang",
+    "dasha",
+    "kundli-milan",
+    "horoscope",
+    "numerology",
+    "tarot",
+    "ephemeris",
+    "planetary-positions",
+    "transits",
+    "retrograde",
+    "eclipse",
+    "grahaapi"
+  ],
+  "license": "MIT",
+  "author": "Astro Shivanii"
+}
