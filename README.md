@@ -1,5 +1,7 @@
 # GrahaAPI MCP server
 
+[![GrahaAPI MCP server on Glama](https://glama.ai/mcp/servers/Vaigo/grahaapi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Vaigo/grahaapi-mcp)
+
 Vedic astrology tools for AI agents. This [Model Context Protocol](https://modelcontextprotocol.io) server lets an agent in Cursor, VS Code, Windsurf or any other MCP host cast a kundli, read the panchang, check the running dasha, match two charts, find the exact moment of any transit, retrograde or eclipse, and reach every public [GrahaAPI](https://grahaapi.com) endpoint, all as native tools.
 
 - **Six curated tools** for the everyday questions: birth chart, panchang, dasha, kundli milan, Bhrigu Nadi and an Astro Shivanii AI reading.
@@ -128,6 +130,7 @@ The server runs on your machine and your key stays in your own config. Each tool
 
 ## Links
 
+- Listed on [Glama](https://glama.ai/mcp/servers/Vaigo/grahaapi-mcp), where you can browse the tools and their quality score, and in the [MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Vaigo)
 - Website: [grahaapi.com](https://grahaapi.com) · MCP page: [grahaapi.com/mcp-server](https://grahaapi.com/mcp-server)
 - API docs: [grahaapi.com/docs](https://grahaapi.com/docs)
 - Get a key: [grahaapi.com/signup](https://grahaapi.com/signup) · Pricing: [grahaapi.com/pricing](https://grahaapi.com/pricing)
